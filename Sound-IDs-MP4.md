@@ -1,4 +1,6 @@
-            G_NPCS = 0,
+  # Group IDs 
+
+         G_NPCS = 0,
             // Common interaction sounds, steps, etc
             G_COMMON1 = 1,
             G_COMMON2 = 2,
